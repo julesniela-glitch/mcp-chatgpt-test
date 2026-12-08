@@ -1,93 +1,203 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Northstar helps growing businesses build clearer strategies, stronger brands, and better digital experiences.">
-  <title>Northstar — Business Growth, Made Clear</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ARc Osteopathy | Croydon Osteopath – Homepage Design</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+:root{--navy:#0B172C;--slate:#334155;--teal:#006A5C;--teal-h:#004F45;--navy-h:#152A50;--org:#F97316;--org-h:#EA580C;--off:#F8F9FA;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(88px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{background:#fff;color:var(--slate);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65}
+h1,h2,h3{color:var(--navy);font-weight:700;line-height:1.2}
+h1{font-size:clamp(2.1rem,5vw,3.25rem)}h2{font-size:clamp(1.6rem,3.5vw,2.25rem)}h3{font-size:1.2rem}
+section{padding:80px 0}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}.alt{background:var(--off)}
+.card{background:#fff;border:1px solid #CBD5E1;border-radius:16px;box-shadow:0 2px 10px rgba(51,65,85,.08)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:10px;padding:14px 26px;min-height:48px;transition:background .15s}
+.btn-book{background:var(--org);color:var(--navy)}.btn-book:hover{background:var(--org-h)}
+.btn-sec{background:var(--navy);color:#fff}.btn-sec:hover{background:var(--navy-h)}
+.link{color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:3px}.link:hover{color:var(--teal-h)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.field{width:100%;border:2px solid var(--slate);border-radius:10px;padding:12px 14px;background:#fff;color:var(--navy);min-height:48px}
+.field:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px rgba(0,106,92,.28)}
+.eyebrow{color:var(--teal);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.chip{display:inline-block;border:1px solid #CBD5E1;border-radius:999px;padding:3px 11px;font-size:.82rem;background:var(--off);margin:0 6px 6px 0}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:999px;background:var(--teal);color:#fff;font-weight:700}
+details.card summary{cursor:pointer;list-style:none;padding:20px 24px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;gap:16px;min-height:48px}
+details.card summary::-webkit-details-marker{display:none}details.card summary::after{content:"+";color:var(--teal);font-size:1.5rem;line-height:1}details[open].card summary::after{content:"\2212"}
+.ph{background:linear-gradient(135deg,#E2E8F0,#F1F5F9);border:2px dashed #94A3B8;display:flex;align-items:center;justify-content:center;color:var(--slate);font-weight:600;text-align:center;padding:16px}
+.dd{position:relative}.dd>button{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--navy);min-height:48px;padding:0 4px}.dd>button:hover,.navl:hover{text-decoration:underline}
+.ddm{display:none;position:absolute;top:100%;left:-12px;min-width:270px;background:#fff;border:1px solid #CBD5E1;border-radius:12px;box-shadow:0 8px 24px rgba(11,23,44,.14);padding:8px}
+.dd:hover .ddm,.dd:focus-within .ddm{display:block}.ddm a{display:block;padding:10px 14px;border-radius:8px;color:var(--navy);font-weight:600}.ddm a:hover{background:var(--off);color:var(--teal)}
+.navl{font-weight:600;color:var(--navy);min-height:48px;display:inline-flex;align-items:center}.mlink{display:block;padding:14px 24px;font-weight:600;color:var(--navy);border-top:1px solid #E2E8F0}
+.phone{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--navy);min-height:48px}.phone svg{color:var(--teal)}.phone:hover{color:var(--teal)}
+.tcard:hover{border-color:var(--teal)}.soc{width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.55);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:#fff}.soc:hover{background:#fff;color:var(--navy)}.fl a{color:#fff}.fl a:hover,.flegal a:hover{text-decoration:underline}footer a:focus-visible{outline-color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="logo" href="#home">Northstar<span>.</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#contact" class="nav-cta">Contact us</a>
-      </nav>
-    </div>
-  </header>
+<a href="#main" class="absolute left-2 -top-20 focus:top-2 z-50 btn btn-sec">Skip to content</a>
 
-  <main>
-    <section id="home" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Strategy • Design • Growth</p>
-          <h1>Build a business that moves <span>forward.</span></h1>
-          <p class="hero-text">We help ambitious teams turn complex challenges into clear strategies, memorable brands, and digital experiences that drive meaningful growth.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Start a conversation</a>
-            <a class="button button-secondary" href="#services">Explore services</a>
-          </div>
-        </div>
-        <div class="hero-card">
-          <div class="glow"></div>
-          <div class="metric"><strong>3×</strong><span>Clearer priorities</span></div>
-          <div class="metric"><strong>42%</strong><span>Faster project launches</span></div>
-          <div class="metric"><strong>24/7</strong><span>Digital experiences</span></div>
-        </div>
-      </div>
-    </section>
+<!-- 1. NAV -->
+<div style="background:var(--navy);color:#fff" class="text-sm font-semibold"><div class="wrap flex flex-wrap justify-center gap-x-10 gap-y-1" style="padding-top:8px;padding-bottom:8px"><span>Croydon Clinic: Serving South London &amp; Surrey</span><span>Book online in under 60 seconds (no GP referral required)</span></div></div>
+<header class="sticky top-0 z-40 bg-white border-b border-slate-300" style="top:0">
+ <div class="wrap flex items-center justify-between gap-4" style="height:76px">
+  <a href="#" class="flex items-center gap-2" aria-label="ARc Osteopathy home"><svg width="46" height="46" viewBox="0 0 46 46" fill="none" aria-hidden="true"><circle cx="23" cy="23" r="19" stroke="#1E2F6B" stroke-width="5"/><path d="M10 25c9 7 19 2 26-7" stroke="#006A5C" stroke-width="4" stroke-linecap="round"/></svg><span class="leading-none"><span class="block text-3xl font-bold" style="color:var(--teal)">ARC</span><span class="block text-xs tracking-widest font-semibold" style="color:var(--teal)">OSTEOPATHY</span></span></a>
+  <nav aria-label="Main" class="hidden lg:flex items-center gap-7">
+   <a href="#" class="navl">Home</a><a href="#why" class="navl">About</a>
+   <div class="dd"><button type="button">Treatments <span aria-hidden="true">▾</span></button><div class="ddm"><a href="#treatments">Specialist Osteopathy</a><a href="#treatments">Advanced Massage Therapy</a><a href="#treatments">Complementary Service</a></div></div>
+   <a href="#" class="navl">Videos</a>
+   <div class="dd"><button type="button">I Need Help With <span aria-hidden="true">▾</span></button><div class="ddm"><a href="#treatments">Back pain</a><a href="#treatments">Neck pain</a><a href="#treatments">Sciatica</a><a href="#treatments">Sports injury</a><a href="#treatments">Headaches</a><a href="#treatments">Baby osteopathy</a></div></div>
+  </nav>
+  <div class="flex items-center gap-3">
+   <a href="tel:02037459532" class="phone" aria-label="Call 020 3745 9532"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.56 3.5a1 1 0 01-.25 1z"/></svg><span class="hidden md:inline">020 3745 9532</span></a>
+   <a href="#contact" class="btn btn-book" style="padding:10px 20px">Book Online</a>
+   <details class="lg:hidden"><summary class="cursor-pointer flex items-center justify-center rounded-lg border-2" style="width:48px;height:48px;border-color:var(--navy);list-style:none;color:var(--navy);font-size:1.4rem" aria-label="Menu">☰</summary><div class="absolute left-0 right-0 bg-white border-b border-slate-300" style="top:100%"><a class="mlink" href="#">Home</a><a class="mlink" href="#why">About</a><a class="mlink" href="#treatments">Treatments</a><a class="mlink" href="#">Videos</a><a class="mlink" href="#help">I Need Help With</a></div></details>
+  </div>
+ </div>
+</header>
 
-    <section id="services" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">What we do</p>
-          <h2>Practical expertise for your next stage.</h2>
-          <p>From first idea to long-term growth, we bring strategy and execution together under one roof.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card"><div class="icon">01</div><h3>Business Strategy</h3><p>Turn goals into a focused roadmap with priorities your team can act on with confidence.</p></article>
-          <article class="service-card"><div class="icon">02</div><h3>Brand &amp; Design</h3><p>Create a distinctive identity and consistent customer experience that builds trust.</p></article>
-          <article class="service-card"><div class="icon">03</div><h3>Digital Growth</h3><p>Improve your digital presence with thoughtful experiences designed to attract and convert.</p></article>
-        </div>
-      </div>
-    </section>
+<main id="main">
+<!-- 2. HERO -->
+<section class="alt">
+ <div class="wrap grid lg:grid-cols-2 gap-12 items-center">
+  <div>
+   <p class="eyebrow mb-4">Expert Osteopaths in Croydon</p>
+   <h1>Expert Osteopathic Care to Get You Moving Pain-Free</h1>
+   <p class="mt-6 text-lg">Helping you recover as quickly as possible and stay pain-free for as long as possible.</p>
+   <div class="mt-8 flex flex-wrap gap-4"><a href="#contact" class="btn btn-book">Book Appointment</a><a href="#treatments" class="btn btn-sec">Our Treatments</a></div>
+   <div class="mt-8 card inline-flex items-center gap-3 px-4 py-3"><span class="font-bold text-lg" style="color:var(--navy)">G</span><span class="text-sm"><span style="color:var(--teal)" aria-label="5 out of 5 stars">★★★★★</span> <strong style="color:var(--navy)">Rated 5/5</strong> by 75+ happy clients</span></div>
+  </div>
+  <div class="ph rounded-2xl" style="aspect-ratio:4/3" role="img" aria-label="Image placeholder: osteopath treating a patient">Hero image placeholder<br>Osteopath treating patient (4:3)</div>
+ </div>
+</section>
 
-    <section id="about" class="section section-alt">
-      <div class="container about-grid">
-        <div><p class="eyebrow">About Northstar</p><h2>Clear thinking. Human approach. Measurable progress.</h2></div>
-        <div>
-          <p>Northstar partners with growing businesses that want to make smarter decisions and create lasting value. We combine strategic thinking with practical delivery so every recommendation has a path to action.</p>
-          <p>Our work is collaborative, transparent, and built around the outcomes that matter most to your business.</p>
-          <a class="text-link" href="#contact">Let’s build what’s next →</a>
-        </div>
-      </div>
-    </section>
+<!-- 3. WHY ARC -->
+<section id="why">
+ <div class="wrap">
+  <div class="text-center mx-auto mb-12" style="max-width:760px"><p class="eyebrow mb-3">Why Croydon chooses Arc Osteopathy</p><h2>Why Arc Osteopathy</h2><p class="mt-5 text-lg">Most clinics treat the symptom. We treat the system. By combining traditional osteopathy with modern rehabilitation techniques like clinical Pilates and myofascial release, we help your recovery last.</p></div>
+  <div id="features" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+ </div>
+</section>
 
-    <section id="contact" class="section contact-section">
-      <div class="container contact-grid">
-        <div><p class="eyebrow">Get in touch</p><h2>Have a challenge worth solving?</h2><p>Tell us a little about your goals and we’ll get back to you with a clear next step.</p></div>
-        <form class="contact-form" id="contact-form">
-          <label>Name<input type="text" name="name" placeholder="Your name" required></label>
-          <label>Email<input type="email" name="email" placeholder="you@company.com" required></label>
-          <label>Message<textarea name="message" rows="5" placeholder="How can we help?" required></textarea></label>
-          <button class="button button-primary" type="submit">Send message</button>
-          <p class="form-status" id="form-status" role="status"></p>
-        </form>
-      </div>
-    </section>
-  </main>
+<section class="alt">
+ <div class="wrap grid lg:grid-cols-2 gap-12 items-center">
+  <div>
+   <p class="eyebrow mb-3">Croydon Osteopathy</p><h2>Active Rehabilitative Care for everyone</h2>
+   <p class="mt-5">Here at Arc Osteopathy, we treat you as an individual, with clinical excellence and integrity. Our team of highly passionate, caring osteopaths in Croydon will help you recover with advanced rehabilitation services tailored precisely to your body’s needs.</p>
+   <p class="mt-5" aria-label="Conditions we treat"><span class="chip">Back Pain</span><span class="chip">Neck Pain &amp; Stiffness</span><span class="chip">Sciatica</span><span class="chip">Headaches</span><span class="chip">Sports Injuries</span><span class="chip">Frozen Shoulder</span><span class="chip">Arthritic Pain</span><span class="chip">Fibromyalgia</span></p>
+   <a href="#method" class="btn btn-sec mt-4">Learn More</a>
+  </div>
+  <div class="grid grid-cols-2 gap-4"><div class="ph rounded-2xl" style="aspect-ratio:1/1" role="img" aria-label="Photo placeholder">Photo</div><div class="ph rounded-2xl" style="aspect-ratio:1/1" role="img" aria-label="Photo placeholder">Photo</div><div class="ph rounded-2xl" style="aspect-ratio:1/1" role="img" aria-label="Photo placeholder">Photo</div><div class="ph rounded-2xl" style="aspect-ratio:1/1" role="img" aria-label="Photo placeholder">Photo</div></div>
+ </div>
+</section>
 
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <a class="logo" href="#home">Northstar<span>.</span></a>
-      <p>© <span id="year"></span> Northstar. All rights reserved.</p>
-    </div>
-  </footer>
-  <script src="script.js"></script>
+<!-- 4. TESTIMONIALS -->
+<section>
+ <div class="wrap"><div class="text-center mb-12"><p class="eyebrow mb-3">Patient stories</p><h2>Testimonials</h2></div><div id="tests" class="grid md:grid-cols-3 gap-6"></div><p class="text-center text-sm mt-6">Testimonial wording is abridged. Paste verbatim reviews and names from the live site.</p></div>
+</section>
+
+<!-- 5. STATS -->
+<section class="alt">
+ <div class="wrap"><dl id="stats" class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center"></dl></div>
+</section>
+
+<!-- Triage -->
+<section id="help">
+ <div class="wrap"><div class="text-center mb-12"><p class="eyebrow mb-3">Ready to make a change?</p><h2>How can we help you today?</h2></div><div id="triage" class="grid md:grid-cols-3 gap-6"></div></div>
+</section>
+
+<!-- 6. TREATMENTS -->
+<section id="treatments" class="alt">
+ <div class="wrap"><div class="text-center mb-12"><p class="eyebrow mb-3">Conditions we treat</p><h2>Our Treatments</h2></div><div id="treat" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div></div>
+</section>
+
+<!-- 7. METHOD -->
+<section id="method">
+ <div class="wrap"><div class="text-center mx-auto mb-12" style="max-width:700px"><p class="eyebrow mb-3">The Arc Method</p><h2>Your 3-Step Path to Recovery</h2><p class="mt-4">We don’t just treat the symptoms. We help with the cause so your recovery is not just a quick fix.</p></div><ol id="steps" class="grid md:grid-cols-3 gap-6"></ol><p class="text-center mt-10"><a href="#contact" class="btn btn-sec">What to expect at your first consultation</a></p></div>
+</section>
+
+<!-- 8. TEAM -->
+<section id="team" class="alt">
+ <div class="wrap"><div class="text-center mx-auto mb-12" style="max-width:760px"><p class="eyebrow mb-3">Arc Osteopathy Croydon</p><h2>Our Team</h2><p class="mt-4">Decades of combined experience and a fresh, patient-focused perspective, in a supportive and professional environment where every patient feels heard, understood and genuinely cared for.</p></div><div id="team-g" class="grid md:grid-cols-3 gap-6"></div></div>
+</section>
+
+<!-- 9. INSURANCE -->
+<section>
+ <div class="wrap text-center"><h2>Insurance We Accept</h2><p class="mt-3">We work in partnership with some of the biggest health insurance providers.</p><ul id="ins" class="mt-10 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></ul><p class="text-sm mt-4">Text wordmarks are placeholders. Use the approved logo files with alt text.</p></div>
+</section>
+
+<!-- 10. FAQ -->
+<section id="faqs" class="alt">
+ <div class="wrap"><div class="text-center mb-10"><p class="eyebrow mb-3">FAQs</p><h2>Frequently Asked Questions</h2></div><div id="faq" class="grid md:grid-cols-2 gap-4 items-start"></div></div>
+</section>
+
+<!-- 11. FINAL CTA + MAP -->
+<section id="contact">
+ <div class="wrap grid lg:grid-cols-2 gap-10 items-stretch">
+  <div class="flex flex-col gap-4">
+   <div class="card p-8">
+    <p class="eyebrow mb-2">Ready to get pain-free?</p><h2>Check our live availability and book your session</h2>
+    <p class="mt-4">Pick a time that suits you in under 60 seconds. No GP referral needed.</p>
+    <ul class="mt-5 space-y-2 font-semibold" style="color:var(--navy)"><li><span style="color:var(--teal)" aria-hidden="true">✓</span> Live availability, six days a week</li><li><span style="color:var(--teal)" aria-hidden="true">✓</span> No hard sell, just a clear plan</li><li><span style="color:var(--teal)" aria-hidden="true">✓</span> Major insurers accepted</li></ul>
+    <a href="#" class="btn btn-book w-full mt-6">Book Online Now</a>
+    <p class="mt-4 text-center">Prefer to talk? <a class="link" href="tel:02037459532">Call 020 3745 9532</a></p>
+   </div>
+   <address class="card p-6 not-italic text-sm flex-1"><strong style="color:var(--navy)">Arc Osteopathy, Croydon</strong><br>3A Overton’s Yard, Croydon, CR0 1SL<br><span class="block mt-3">Our clinic is situated in Central Croydon, in Overton’s Yard, near Church Street.</span><span class="block mt-3"><strong style="color:var(--navy)">Walking:</strong> We are a direct 8-minute walk from East Croydon Station, 10 minutes from West Croydon Rail and Bus Station, and just 2–3 minutes from the George Street Tram stop. We are also an easy 15-minute walk from South Croydon Station.</span><span class="block mt-3"><strong style="color:var(--navy)">Driving:</strong> If you are travelling by car, secure local parking is available immediately adjacent to the clinic at the Q-Park Surrey Street car park.</span><a class="link block mt-3" href="https://www.google.com/maps/search/?api=1&query=3A+Overton%27s+Yard+Croydon+CR0+1SL" target="_blank" rel="noopener">Get directions →<span class="sr-only"> in Google Maps (opens in a new tab)</span></a></address>
+  </div>
+  <div class="flex flex-col gap-4"><div class="ph rounded-2xl flex-1" style="min-height:320px" role="img" aria-label="Map placeholder: Arc Osteopathy, Croydon">Google Map embed placeholder<br>Arc Osteopathy, Croydon</div>
+  <div class="card p-6"><h3>Opening hours</h3><table class="w-full mt-3 text-sm"><caption class="sr-only">Clinic opening hours</caption><tbody>
+  <tr class="border-b border-slate-300"><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Monday</th><td class="text-right py-2">10am – 8pm</td></tr>
+  <tr class="border-b border-slate-300"><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Tuesday</th><td class="text-right py-2">11am – 8pm</td></tr>
+  <tr class="border-b border-slate-300"><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Wednesday</th><td class="text-right py-2">2pm – 7pm</td></tr>
+  <tr class="border-b border-slate-300"><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Thursday</th><td class="text-right py-2">9am – 8pm</td></tr>
+  <tr class="border-b border-slate-300"><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Friday</th><td class="text-right py-2">11am – 5pm</td></tr>
+  <tr class="border-b border-slate-300"><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Saturday</th><td class="text-right py-2">9am – 5:30pm</td></tr>
+  <tr><th scope="row" class="text-left py-2 font-semibold" style="color:var(--navy)">Sunday</th><td class="text-right py-2">Closed</td></tr>
+  </tbody></table></div></div>
+ </div>
+</section>
+<!-- BLOG STRIP -->
+<section id="blog" class="alt">
+ <div class="wrap">
+  <div class="flex flex-wrap items-end justify-between gap-4 mb-10"><div><p class="eyebrow mb-3">Latest posts</p><h2>From the blog</h2></div><a href="#" class="link">View all posts →</a></div>
+  <div class="grid md:grid-cols-3 gap-6">
+   <article class="card p-6 flex flex-col"><div class="ph rounded-xl mb-5" style="aspect-ratio:16/9" role="img" aria-label="Featured image placeholder">Featured image</div><p class="text-sm"><span class="chip">Category</span> <time datetime="2026-11-01">Date placeholder</time></p><h3 class="mt-2"><a href="#" class="hover:underline">Latest blog post title goes here</a></h3><p class="mt-2 text-sm">One-sentence excerpt that tells the reader what they will learn.</p><a href="#" class="link mt-4">Read more →<span class="sr-only"> about this post</span></a></article>
+   <article class="card p-6 flex flex-col"><div class="ph rounded-xl mb-5" style="aspect-ratio:16/9" role="img" aria-label="Featured image placeholder">Featured image</div><p class="text-sm"><span class="chip">Category</span> <time datetime="2026-10-15">Date placeholder</time></p><h3 class="mt-2"><a href="#" class="hover:underline">Second blog post title goes here</a></h3><p class="mt-2 text-sm">One-sentence excerpt that tells the reader what they will learn.</p><a href="#" class="link mt-4">Read more →<span class="sr-only"> about this post</span></a></article>
+   <article class="card p-6 flex flex-col"><div class="ph rounded-xl mb-5" style="aspect-ratio:16/9" role="img" aria-label="Featured image placeholder">Featured image</div><p class="text-sm"><span class="chip">Category</span> <time datetime="2026-10-01">Date placeholder</time></p><h3 class="mt-2"><a href="#" class="hover:underline">Third blog post title goes here</a></h3><p class="mt-2 text-sm">One-sentence excerpt that tells the reader what they will learn.</p><a href="#" class="link mt-4">Read more →<span class="sr-only"> about this post</span></a></article>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer style="background:var(--navy);color:#fff">
+ <div class="wrap grid sm:grid-cols-2 lg:grid-cols-4 gap-10" style="padding-top:64px;padding-bottom:48px">
+  <div>
+   <a href="#" class="flex items-center gap-2" aria-label="ARc Osteopathy home"><svg width="46" height="46" viewBox="0 0 46 46" fill="none" aria-hidden="true"><circle cx="23" cy="23" r="19" stroke="#fff" stroke-width="5"/><path d="M10 25c9 7 19 2 26-7" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/></svg><span class="leading-none"><span class="block text-3xl font-bold">ARC</span><span class="block text-xs tracking-widest font-semibold">OSTEOPATHY</span></span></a>
+   <p class="mt-5 font-semibold">Active Rehabilitative Care for everyone: Osteopaths in Surrey and South London.</p>
+   <p class="mt-3 text-sm">Follow us for the latest updates, free guidance and tips to help you be pain-free.</p>
+   <div class="mt-5 flex flex-wrap gap-3"><a class="soc" href="#" aria-label="Facebook">f</a><a class="soc" href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a><a class="soc" href="#" aria-label="Google reviews">G</a><a class="soc" href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 8.5v7l6-3.5z"/><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a><a class="soc" href="#" aria-label="X">X</a></div>
+  </div>
+  <nav aria-label="Footer" class="fl"><h2 style="color:#fff;font-size:1rem;letter-spacing:.06em;text-transform:uppercase">Quick links</h2><ul class="mt-4 space-y-1"><li><a class="navl" style="color:#fff" href="#">Home</a></li><li><a class="navl" style="color:#fff" href="#why">About Us</a></li><li><a class="navl" style="color:#fff" href="#treatments">Services Offered</a></li><li><a class="navl" style="color:#fff" href="#help">I Need Help With</a></li><li><a class="navl" style="color:#fff" href="#">Latest Blogs</a></li><li><a class="navl" style="color:#fff" href="#contact">Contact Us</a></li></ul></nav>
+  <div class="fl"><h2 style="color:#fff;font-size:1rem;letter-spacing:.06em;text-transform:uppercase">Find us</h2><address class="mt-4 not-italic"><strong>ARC Osteopathy Croydon</strong><br>3A Overton’s Yard,<br>Croydon<br>CR0 1SL</address><p class="mt-3"><a class="font-bold underline" href="tel:02037459532">020 3745 9532</a></p></div>
+  <div><h2 style="color:#fff;font-size:1rem;letter-spacing:.06em;text-transform:uppercase">Book your visit</h2><p class="mt-4 text-sm">Appointments six days a week, with no GP referral required.</p><a href="#contact" class="btn btn-book mt-4">Book Online</a></div>
+ </div>
+ <div style="border-top:1px solid rgba(255,255,255,.25)"><div class="wrap flegal flex flex-wrap justify-between gap-x-8 gap-y-2 text-sm" style="padding-top:20px;padding-bottom:8px"><span>© 2026 Arc Osteopathy And Health Limited. All rights reserved. Registered in England and Wales #10304938.</span><span>ICO: ZA341930 · <a href="#">Privacy</a> · <a href="#">Complaints</a></span></div><p class="wrap text-sm" style="padding-bottom:20px">Osteopath Website and Osteopath SEO by Congruent Marketing</p></div>
+</footer>
+
+<script>
+const $=i=>document.getElementById(i);
+const fill=(id,arr,fn)=>{$(id).innerHTML=arr.map(fn).join("")};
+fill("features",[["6-Day Availability","Flexible appointment times to fit your schedule throughout the week."],["No Hard Sell","A transparent approach with no pressure to buy expensive treatment courses."],["Trusted Care","Professional osteopathic care you can rely on, backed by years of experience."],["Tailored Treatment Plans","Personalised plans designed specifically for your needs and goals."],["Exercise Videos","Our own videos connected to your recovery plan, for your convenience."],["Proven Results","We’ve helped thousands of people using evidence-based techniques."]],f=>`<div class="card p-6"><span class="ico" aria-hidden="true">✓</span><h3 class="mt-4">${f[0]}</h3><p class="mt-2 text-sm">${f[1]}</p></div>`);
+fill("tests",[["Alan and the team are wonderful. I’ve been a patient here for two years and have followed their advice through both pain and recovery.","Patient name"],["Alan is very friendly, professional and knowledgeable. My neck felt much better after one treatment, and I’d highly recommend Arc.","Patient name"],["I first met Alan back in 2014 after injuring my back. Treatment and exercises got me back to the things I love.","Patient name"]],t=>`<figure class="card p-8"><div style="color:var(--teal)" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="mt-4">“${t[0]}”</blockquote><figcaption class="mt-6 font-semibold" style="color:var(--navy)">${t[1]}<span class="block font-normal text-sm">Google review</span></figcaption></figure>`);
+fill("stats",[["17+","Years of experience"],["3.2k+","Happy customers"],["16k+","Appointments"],["4.9/5","Customer reviews"]],s=>`<div class="card p-8"><dt class="sr-only">${s[1]}</dt><dd class="text-4xl font-bold" style="color:var(--teal)">${s[0]}</dd><p class="mt-1 text-sm font-semibold" aria-hidden="true">${s[1]}</p></div>`);
+fill("triage",[["+","I’m in Pain","Tell us your symptoms and we’ll match you with the right treatment, fast.","Book a pain consultation","#contact"],["✓","I Need a Treatment","Browse our full range of professional osteopathic services.","See treatments","#treatments"],["→","I’m a New Patient","Learn what to expect at your first visit, from forms to first treatment.","What to expect","#method"]],c=>`<div class="card p-8 text-center"><span class="ico" aria-hidden="true">${c[0]}</span><h3 class="mt-4">${c[1]}</h3><p class="mt-2 mb-4">${c[2]}</p><a href="${c[4]}" class="link">${c[3]} →</a></div>`);
+const TI=['<rect x="9" y="2" width="6" height="4" rx="1.5"/><rect x="8" y="8" width="8" height="4" rx="1.5"/><rect x="9" y="14" width="6" height="4" rx="1.5"/><path d="M12 18v4"/>','<path d="M3 8c3-3 5 3 9 0s6 3 9 0M3 15c3-3 5 3 9 0s6 3 9 0"/>','<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>'];
+fill("treat",[["Specialist Osteopathy","Relief of Back Pain, Neck Pain, Joint Stiffness, and Sciatica. Combines soft-tissue mobilisation to restore natural alignment, decrease structural stress, and resolve core nerve pain.",["Classical Osteopathy","Traditional Osteopathy","Structural Osteopathy","Visceral Osteopathy","Cranial Osteopathy","Baby Osteopathy"]],["Advanced Massage Therapy","Targeted soft-tissue manipulation for Muscle Ache, Sports Injury, and Muscle Cramp. Increases local circulation, reduces muscular tension, and breaks down painful scar tissue.",["Sports Massage","Remedial Massage","Myofascial Release"]],["Complementary Service","Advanced clinical intervention for Chronic Pain Management, Tension Headache, and Postural Rehab. Accelerates cellular healing, improves movement, and rebuilds long-term core stability.",["Western Acupuncture","Dry Needling","Clinical Pilates (Core Stabilisation)","Kinesio Taping","Biomechanical Assessment","Ultrasound Therapy"]]],(t,i)=>`<article class="card tcard p-8 flex flex-col"><span class="inline-flex items-center justify-center rounded-xl" style="width:48px;height:48px;border:2px solid var(--teal);color:var(--teal)" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${TI[i]}</svg></span><h3 class="mt-5" style="font-size:1.35rem">${t[0]}</h3><p class="mt-3">${t[1].replace(/^([^.]+\.)/,'<strong style="color:var(--navy)">$1</strong>')}</p><div class="mt-5 pt-5 border-t border-slate-300"><p class="eyebrow mb-3" style="font-size:.72rem">Includes</p><ul class="space-y-1 text-sm">${t[2].map(n=>`<li class="flex gap-2"><span style="color:var(--teal)" aria-hidden="true">•</span>${n}</li>`).join("")}</ul></div><a href="#" class="link block mt-auto pt-6">Learn More →<span class="sr-only"> about ${t[0]}</span></a></article>`);
+fill("steps",[["The Consultation","A thorough assessment and diagnosis of your condition, so we find the real source of your pain."],["Bespoke Treatment Plan","A clear plan with hands-on treatment, built around your goals and lifestyle."],["Active Functional Rehab","Targeted exercises and rehab to rebuild strength and keep the pain from returning."]],(s,i)=>`<li class="card p-8"><span class="ico" aria-hidden="true">${i+1}</span><h3 class="mt-4">${s[0]}</h3><p class="mt-3">${s[1]}</p></li>`);
+fill("team-g",[["Alan Rowe","Principal Osteopath","GOsC No: 7280",["Alan has spent over 20 years in healthcare, including a decade teaching in the sports massage field."]],["Lily Camilleri","Associate Osteopath","GOsC No: 11689",["Lily is a former award-winning graduate from NESCOT. She brings passion, energy, and a modern approach to osteopathic care.","She has a special interest in children’s osteopathy."]],["Michaela Shaw","Podiatry &amp; Chiropody","Reg No: CH32561",["Michaela is a highly skilled HCPC-registered podiatrist with 15 years of experience.","Her services include routine chiropody, verruca treatments, nail surgery, and Wilde-Pedique prosthetic nails, ensuring all her patients receive expert care for their foot health needs."]]],p=>`<article class="card tcard overflow-hidden flex flex-col"><div class="ph" style="aspect-ratio:1/1;border-radius:0;border-width:0 0 2px 0" role="img" aria-label="Portrait placeholder: ${p[0]}">Square portrait<br>${p[0]}</div><div class="p-6 flex flex-col flex-1"><h3 style="font-size:1.35rem">${p[0]}</h3><p class="font-semibold" style="color:var(--teal)">${p[1]}</p><p class="text-sm font-semibold">${p[2]}</p><div class="mt-4 space-y-3 text-[15px]">${p[3].map(b=>`<p>${b}</p>`).join("")}</div><a href="#contact" class="link block mt-auto pt-6">Book with ${p[0].split(" ")[0]} →</a></div></article>`);
+fill("ins",["Aviva","WPA Healthcare","Vitality Health","Simplyhealth","Other major insurers"],n=>`<li class="card py-6 px-2 font-bold" style="color:var(--navy)">${n}</li>`);
+fill("faq",[["What is Osteopathy?","Osteopathy is a hands-on approach that treats pain and movement problems by working on the muscles, joints and connective tissue."],["How do we help?","We find the cause of your pain, treat it, then give you rehab to help the results last."],["What osteopathic treatments do we provide?","Specialist osteopathy, advanced massage therapy and complementary services such as acupuncture, dry needling and clinical Pilates."],["How else can Osteopathy help you?","Beyond back and neck pain, it can help with headaches, joint stiffness, sports injuries and postural problems."],["Are you a local Croydon Osteopath?","Yes. Our clinic is in Croydon and serves patients across South London and Surrey."],["Do I need a GP Referral or Private Insurance?","No referral is needed. You can book directly online, and we accept many private insurers."]],q=>`<details class="card"><summary>${q[0]}</summary><p class="px-6 pb-6">${q[1]}</p></details>`);
+</script>
 </body>
 </html>
